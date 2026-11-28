@@ -24,11 +24,11 @@ const SERVICES = [
 ];
 
 const BUDGETS = [
-  "Under ₹2,000",
-  "₹2,000–₹5,000",
-  "₹5,000–₹10,000",
-  "₹10,000+",
-  "Not sure yet",
+  "Under ₹200",
+  "₹200–₹500",
+  "₹500–₹1,000",
+  "₹1,000–₹3,000 (Combo Offer)",
+  "Let's Discuss",
 ];
 
 const CARDS = [
